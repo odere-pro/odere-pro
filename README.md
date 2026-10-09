@@ -20,15 +20,6 @@
   <a href="https://medium.com/@odere.pub"><img alt="Medium" src="https://img.shields.io/badge/Medium-Read-000000?style=flat-square&logo=medium&logoColor=white"></a>
 </p>
 
-## Featured work
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[claude-aws-architect](https://github.com/odere-pro/claude-aws-architect)** | Claude Code plugin for AWS **Well-Architected SDLC** — 5 agents, 6 MCP servers, 15 skills, and 34 validation gates, with every factual claim grounded against AWS docs via MCP. | `Shell` · `AWS CDK` · `MCP` · `D2` |
-| **[claude-agentline](https://github.com/odere-pro/claude-agentline)** | Fast, themeable **statusline for Claude Code** — git, tokens, context window, rate limits, 38 widgets, and a live TUI editor. Shipped on [npm](https://www.npmjs.com/package/@odere-pro/agentline). | `TypeScript` · `Node` · `CLI` |
-| **[claude-calibration](https://github.com/odere-pro/claude-calibration)** | Plugin that **calibrates your Claude Code setup** through an evaluate → plan → calibrate → re-evaluate loop, then scaffolds config so the same issues can't recur. | `Shell` · `Multi-agent` |
-| **[claude-wiki-pages-plugin](https://github.com/odere-pro/claude-wiki-pages-plugin)** | Karpathy's **LLM Wiki for Obsidian**, shipped as a four-layer, hook-enforced agent stack with multi-agent orchestration. | `TypeScript` · `Agents` |
-
 ## Let's build
 
 Open to **forward-deployed AI engineering, founding-team, and technical-cofounder**
