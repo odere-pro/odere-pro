@@ -20,6 +20,11 @@
   <a href="https://medium.com/@odere.pub"><img alt="Medium" src="https://img.shields.io/badge/Medium-Read-000000?style=flat-square&logo=medium&logoColor=white"></a>
 </p>
 
+## Projects
+
+- **[ocr-reader](https://github.com/odere-pro/ocr-reader)** · Local-first bank statement parser: CSV, Excel, PDF, photos and bank formats to one verified standard report. Python library, CLI, REST API and MCP server; no document leaves your machine.
+- **[Software Design Atlas](https://odere-pro.github.io/software-design-atlas/)** · A cross-linked reference of software design patterns, case studies, hazards and principles. ([source](https://github.com/odere-pro/software-design-atlas))
+
 ## Let's build
 
 Open to **forward-deployed AI engineering, founding-team, and technical-cofounder**
