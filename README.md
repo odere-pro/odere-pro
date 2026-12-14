@@ -9,7 +9,7 @@
 
 <p align="center">
   I take AI agents from prototype to production — and build the Claude Code plugins,
-  multi-agent systems, and cloud architecture that get them there.<br/>
+  multi-agent systems, and local-first AI apps that get them there.<br/>
   Creator of <b>agentic-dev-kit</b>, a Claude Code marketplace of plugins and agent teams, and of local-first AI agents that run on your own machine.
 </p>
 
