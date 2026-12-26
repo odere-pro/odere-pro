@@ -5,12 +5,10 @@
 
 <h1 align="center">Oleksandr Derechei</h1>
 
-<p align="center"><b>Forward Deployed AI Engineer · Founder</b></p>
+<p align="center"><b>Applied AI Engineer · System thinker · Product thinker</b></p>
 
 <p align="center">
-  I take AI agents from prototype to production — and build the Claude Code plugins,
-  multi-agent systems, and local-first AI apps that get them there.<br/>
-  Creator of <b>agentic-dev-kit</b>, a Claude Code marketplace of plugins and agent teams, and of local-first AI agents that run on your own machine.
+  I build agents that do real work, checks that keep them honest, and interfaces people want to use.
 </p>
 
 <p align="center">
@@ -21,19 +19,26 @@
 
 ## Projects
 
-- **[ocr-reader](https://github.com/odere-pro/ocr-reader)** · Local-first bank statement parser: CSV, Excel, PDF, photos and bank formats to one verified standard report. Python library, CLI, REST API and MCP server; no document leaves your machine.
-- **[agentic-dev-kit](https://github.com/odere-pro/agentic-dev-kit)** · Claude Code marketplace of six plugins and two agent teams: PII guard, regulation checks, house rules, model-gateway guard, evals and team-build.
-- **[acme-reference-check](https://github.com/odere-pro/acme-reference-check)** · Checks a draft GP referral against the receiving unit's requirements and lists what is missing, each with verified evidence. Synthetic FHIR data. ([site](https://odere-pro.github.io/acme-reference-check/))
-- **[weekly-engineering-digest-agent](https://github.com/odere-pro/weekly-engineering-digest-agent)** · Weekly digest of the 3-5 AI and platform releases that matter, built from RSS and GitHub releases on local Ollama. $0 per run.
-- **[Software Design Atlas](https://odere-pro.github.io/software-design-atlas/)** · A cross-linked reference of software design patterns, case studies, hazards and principles. ([source](https://github.com/odere-pro/software-design-atlas))
+### Applied AI
 
-## Let's build
+- **[ocr-reader](https://github.com/odere-pro/ocr-reader)** · Turns any bank statement, from CSV to a phone photo, into one verified report. It runs fully offline, and balance checks flag what does not add up.
+- **[acme-reference-check](https://github.com/odere-pro/acme-reference-check)** · Reads a draft GP referral and lists what the receiving unit needs but the draft lacks, each with its evidence. Synthetic FHIR data only. ([site](https://odere-pro.github.io/acme-reference-check/))
+- **[weekly-engineering-digest-agent](https://github.com/odere-pro/weekly-engineering-digest-agent)** · Picks the 3 to 5 AI and platform releases that matter to a team each week, on local models at no cost per run.
 
-Open to **forward-deployed AI engineering, founding-team, and technical-cofounder**
-conversations — and to collaborating on open-source agent tooling.
+### Systems
+
+- **[agentic-dev-kit](https://github.com/odere-pro/agentic-dev-kit)** · A Claude Code marketplace with 6 plugins and 2 agent teams: privacy hooks, regulation checks, house rules, a gateway guard and evals.
+- **[software-design-atlas](https://github.com/odere-pro/software-design-atlas)** · 448 linked pages on software design: patterns, case studies, hazards and principles. ([site](https://odere-pro.github.io/software-design-atlas/))
+
+### Product and interface
+
+- **[ui-components-kit](https://github.com/odere-pro/ui-components-kit)** · My design system: tokens, themes and the same components for Astro and Svelte, including parts for work with an agent. ([Storybook](https://odere-pro.github.io/ui-components-kit/astro/), [npm](https://www.npmjs.com/package/@odere-pro/ui-components-kit-astro))
+- **[ui-components-marketplace](https://github.com/odere-pro/ui-components-marketplace)** · 4 Claude Code plugins to design, build, test and debug interfaces.
+
+## Contact
+
+Open to applied AI engineering and founding-team roles.
 
 - **Portfolio** · [odere-pro.github.io](https://odere-pro.github.io)
 - **LinkedIn** · [in/oleksander-derechei](https://www.linkedin.com/in/oleksander-derechei)
 - **Medium** · [@odere.pub](https://medium.com/@odere.pub)
-
-<p align="center"><i>Building software that agents — and humans — love to use.</i></p>
