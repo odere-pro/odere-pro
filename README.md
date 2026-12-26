@@ -23,7 +23,7 @@
     <td align="center"><b>13</b><br/>AI agents</td>
     <td align="center"><b>2</b><br/>Marketplaces</td>
     <td align="center"><b>54</b><br/>Skills</td>
-    <td align="center"><b>66</b><br/>UI components</td>
+    <td align="center"><b>66</b><br/><a href="https://odere-pro.github.io/ui-components-kit/svelte/">UI components</a></td>
   </tr>
 </table>
 
@@ -42,7 +42,7 @@
 
 ### Product and interface
 
-- **[ui-components-kit](https://github.com/odere-pro/ui-components-kit)** · My design system: tokens, themes and the same components for Astro and Svelte, including parts for work with an agent. ([Storybook](https://odere-pro.github.io/ui-components-kit/astro/), [npm](https://www.npmjs.com/package/@odere-pro/ui-components-kit-astro))
+- **[ui-components-kit](https://github.com/odere-pro/ui-components-kit)** · My design system: tokens, themes and the same components for Astro and Svelte, including parts for work with an agent. ([Storybook](https://odere-pro.github.io/ui-components-kit/svelte/), [npm](https://www.npmjs.com/package/@odere-pro/ui-components-kit-astro))
 - **[ui-components-marketplace](https://github.com/odere-pro/ui-components-marketplace)** · 4 Claude Code plugins to design, build, test and debug interfaces.
 
 ## Contact
