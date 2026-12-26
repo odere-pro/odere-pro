@@ -17,6 +17,16 @@
   <a href="https://medium.com/@odere.pub"><img alt="Medium" src="https://img.shields.io/badge/Medium-Read-000000?style=flat-square&logo=medium&logoColor=white"></a>
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center"><b>7</b><br/>Projects</td>
+    <td align="center"><b>13</b><br/>AI agents</td>
+    <td align="center"><b>2</b><br/>Marketplaces</td>
+    <td align="center"><b>54</b><br/>Skills</td>
+    <td align="center"><b>66</b><br/>UI components</td>
+  </tr>
+</table>
+
 ## Projects
 
 ### Applied AI
